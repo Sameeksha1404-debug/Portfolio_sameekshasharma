@@ -7,11 +7,11 @@ export default function Navbar() {
                     Sameeksha Sharma
                 </a>
                 <div className="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
-                    <a href="#about" className="hover:text-purple-400 transition">About Us</a>
-                    <a href="#projects" className="hover:text-purple-400 transition">Projects</a>
-                    <a href="#experience" className="hover:text-purple-400 transition">Experience</a>
-                    <a href="#skills" className="hover:text-purple-400 transition">Skills</a>
-                    <a href="#contact" className="hover:text-purple-400 transition">Contact</a>
+                    <a href="/#about" className="hover:text-purple-400 transition">About Us</a>
+                    <a href="/#projects" className="hover:text-purple-400 transition">Projects</a>
+                    <a href="/#experience" className="hover:text-purple-400 transition">Experience</a>
+                    <a href="/#skills" className="hover:text-purple-400 transition">Skills</a>
+                    <a href="/#contact" className="hover:text-purple-400 transition">Contact</a>
                 </div>
                 <a href="/#contact" className="bg-purple-600 hover:bg-purple-500 text-white px-5 py-2.5 rounded-full text-sm font-semibold transition shadow-lg shadow-purple-600/20">
                     Let's Talk
