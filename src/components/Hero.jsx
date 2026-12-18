@@ -64,7 +64,7 @@ export default function Hero() {
                     {/* Action Buttons */}
                     <div className="flex flex-wrap items-center gap-4 pt-2">
                         <a 
-                            href="#contact" 
+                            href="/#contact" 
                             className="bg-white text-gray-900 hover:bg-gray-100 px-7 py-3 rounded-full font-semibold text-sm shadow-xl transition-transform duration-300 ease-in-out hover:scale-105 transform inline-block"
                         >
                             Hire Me
