@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import image from "../portfolio_img.jpeg"; 
+
 
 export default function Hero() {
     const linkedinUrl = "https://www.linkedin.com/in/sameekshasanjay140404";
@@ -111,7 +111,7 @@ export default function Hero() {
                     <div className="absolute w-[320px] h-[320px] md:w-[420px] md:h-[420px] bg-purple-600/30 rounded-full blur-[80px] -z-10"></div>
                     <div className="relative w-72 h-80 md:w-96 md:h-[420px] rounded-3xl overflow-hidden bg-[#0c0c14]/70 backdrop-blur-md p-2 border border-purple-500/30 shadow-[0_0_50px_-10px_rgba(168,85,247,0.25)] transition-transform duration-300 ease-in-out hover:scale-[1.02]">
                         <img 
-                            src={image} 
+                            src="https://res.cloudinary.com/xueqseyt/image/upload/v1797609792/sameeksha.jpg" 
                             alt="Sameeksha Sharma" 
                             className="w-full h-full object-cover rounded-2xl"
                             onError={(e)=>{e.target.style.display='none'; e.target.nextSibling.style.display='flex';}}
